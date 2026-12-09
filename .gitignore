@@ -140,3 +140,6 @@ vite.config.ts.timestamp-*
 
 # Bundle code
 build/
+
+# Wrangler
+.wrangler/

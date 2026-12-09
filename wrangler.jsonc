@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "a-comapeo-app",
+  "compatibility_date": "2026-12-09",
+  "assets": {
+    "directory": "./build",
+  },
+  "workers_dev": true,
+  "preview_urls": true,
+  "previews": {},
+  "observability": {
+    "enabled": true,
+  },
+}

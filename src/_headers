@@ -1,0 +1,6 @@
+# Extensionless, so Content-Type can't be inferred from the filename
+/apple-app-site-association
+  Content-Type: application/json
+
+/.well-known/apple-app-site-association
+  Content-Type: application/json
