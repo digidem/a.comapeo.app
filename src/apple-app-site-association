@@ -1,0 +1,8 @@
+{
+  "applinks": {
+    "com.comapeo": {"components": []},
+    "com.comapeo.dev": {"components": []},
+    "com.comapeo.rc": {"components": []},
+    "com.comapeo.pre": {"components": []}
+  }
+}
