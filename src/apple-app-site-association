@@ -1,8 +1,15 @@
 {
   "applinks": {
-    "com.comapeo": {"components": []},
-    "com.comapeo.dev": {"components": []},
-    "com.comapeo.rc": {"components": []},
-    "com.comapeo.pre": {"components": []}
+    "details": [
+      {
+        "appIDs": [
+          "V38QL3ZC3T.com.comapeo",
+          "V38QL3ZC3T.com.comapeo.dev",
+          "V38QL3ZC3T.com.comapeo.rc",
+          "V38QL3ZC3T.com.comapeo.pre"
+        ],
+        "components": [{ "/": "/invite" }]
+      }
+    ]
   }
 }
