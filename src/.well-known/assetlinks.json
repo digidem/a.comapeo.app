@@ -1,0 +1,42 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.comapeo.dev",
+      "sha256_cert_fingerprints": [
+        "8E:C4:12:BA:C2:1D:89:5E:82:D4:BE:2B:5F:8A:17:23:BD:C9:F7:E7:8C:AF:C5:89:8C:86:03:A7:48:CB:1B:50"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.comapeo.rc",
+      "sha256_cert_fingerprints": [
+        "8F:CE:88:CC:3F:4A:C7:3E:85:04:44:C1:C8:54:04:8F:B9:BE:7A:DF:22:C0:D6:2C:5D:E3:69:97:5C:FB:5E:98"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.comapeo.pre",
+      "sha256_cert_fingerprints": [
+        "76:13:3A:C1:53:2F:D0:9C:80:D2:E8:A5:50:89:C7:5D:64:E6:D2:B8:94:B1:70:12:A1:BF:7E:CC:97:AD:02:41"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.comapeo",
+      "sha256_cert_fingerprints": [
+        "F8:81:23:ED:1F:33:47:92:C0:7F:1D:F2:0A:C9:10:38:ED:25:69:C3:F9:3F:46:AC:B4:82:46:2D:1D:AF:70:54"
+      ]
+    }
+  }
+]
